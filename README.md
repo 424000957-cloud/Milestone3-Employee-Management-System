@@ -8,11 +8,11 @@ A full-stack Employee Management System built for **Python 2 – Week 18 Termina
 
 | Member Name | Role | Assigned Components & Code Responsibilities |
 | :--- | :--- | :--- |
-| **Nabayat, Charisse B.** | Group Leader / Lead Full-Stack & API Integrator | Project architecture (`myproject/settings.py`), REST API endpoints (`myapp/views.py`, `myapp/urls.py`), Django-Tkinter real-time sync testing, and system integration. |
-| **Atibagos, Angela G.** | Backend & Database Developer | Database schema and models (`myapp/models.py`), Django admin registration (`myapp/admin.py`), database migrations, and superuser authentication setup. |
-| **Gabriel, Sam Jared G.** | Desktop GUI & API Client Developer | Tkinter Admin Dashboard (`admin_dashboard.py`), Treeview data table, form inputs, and `requests` HTTP integration (`GET`, `POST`, `PUT`, `DELETE`). |
-| **Ardales, Ma. Jaslene O.** | Web Frontend & Documentation Lead | Web Portal UI templates (`login.html`, `index.html`), user authentication views, system testing, `README.md`, and final project documentation. |
-
+| *Nabayat, Charisse B.* | Group Leader / Lead Full-Stack & API Integrator | Project architecture (myproject/settings.py), REST API endpoints (myapp/views.py, myapp/urls.py), Django-Tkinter real-time sync testing, and system integration. |
+| *Atibagos, Angela G.* | Backend & Database Developer | Database schema and models (myapp/models.py), Django admin registration (myapp/admin.py), database migrations, and superuser authentication setup. |
+| *Gabriel, Sam Jared G.* | Desktop GUI & API Client Developer | Tkinter Admin Dashboard (admin_dashboard.py), Treeview data table, form inputs, and requests HTTP integration (GET, POST, PUT, DELETE). |
+| *Ardales, Ma. Jaslene O.* | Web Frontend & Documentation Lead | Web Portal UI templates (login.html, index.html), user authentication views, system testing, README.md, and final project documentation. |
+| *Climacosa, Ayron* | QA, Testing & Deployment Lead | End-to-end CRUD and API validation across Web and Tkinter modules, requirements.txt dependency verification, GitHub repository setup, and presentation readiness. |
 ---
 
 ## System Architecture & Features
